@@ -1,0 +1,12 @@
+
+# keep local Vercel metadata and scratch folders out of uploads
+.vercel
+.cloud-attachments
+openshorts
+opensource-clipping
+.freebuff
+dist
+node_modules
+.env
+.env.*
+!/.env.example
