@@ -3,9 +3,9 @@ import './Testimonials.css'
 
 const reviews = [
   {
-    name: 'KianPlays',
+    name: 'Gabo Games',
     role: 'SMP creator',
-    initials: 'KP',
+    initials: 'GG',
     quote:
       "Viaan's first thumbnail made a video I'd written off look like the biggest upload on my channel. He sent two expression variants with it, so I could actually test which face did the work.",
   },
