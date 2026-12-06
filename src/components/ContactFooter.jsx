@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'motion/react'
-import { BRAND, NAV_LINKS, SOCIALS } from '../data/site'
-import { ArrowRight, Check, SOCIAL_ICONS } from './Icons'
+import { BRAND, EMAIL, NAV_LINKS, SOCIALS } from '../data/site'
+import { ArrowRight, Check, Mail, SOCIAL_ICONS } from './Icons'
 import './ContactFooter.css'
 
 const PROJECT_OPTIONS = ['Single thumbnail', 'Content pack', 'Monthly retainer', 'Not sure yet']
@@ -95,6 +95,11 @@ export default function ContactFooter() {
                   <Check size={13} /> Source files and 3D rigs on packs and retainers
                 </li>
               </ul>
+
+              <a className="contact__email" href={`mailto:${EMAIL}`}>
+                <Mail size={15} />
+                {EMAIL}
+              </a>
 
               <div className="contact__socials">
                 <span>Elsewhere</span>
@@ -258,6 +263,9 @@ export default function ContactFooter() {
                   <p className="form__note">
                     Nothing is charged until the concept is approved. Your details stay between us.
                   </p>
+                  <p className="form__note form__note--email">
+                    Prefer email? <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+                  </p>
                   <p className="sr-only" aria-live="polite">
                     {status === 'loading' ? 'Sending your request' : ''}
                   </p>
@@ -311,6 +319,10 @@ export default function ContactFooter() {
                 )
               })}
             </div>
+            <a className="footer__email" href={`mailto:${EMAIL}`}>
+              <Mail size={15} />
+              {EMAIL}
+            </a>
           </div>
         </div>
 

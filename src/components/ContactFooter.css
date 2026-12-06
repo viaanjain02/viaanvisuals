@@ -53,6 +53,33 @@
   color: var(--gold);
 }
 
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 100%;
+  margin-top: 26px;
+  padding-bottom: 3px;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  color: var(--ivory);
+  border-bottom: 1px solid rgba(228, 192, 140, 0.35);
+  overflow-wrap: anywhere;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.contact__email svg {
+  flex: none;
+  color: var(--gold);
+}
+
+.contact__email:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
 .contact__socials {
   display: flex;
   align-items: center;
@@ -228,6 +255,21 @@
   line-height: 1.6;
   color: var(--dim);
   text-align: center;
+}
+
+.form__note--email {
+  margin-top: -4px;
+}
+
+.form__note--email a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+
+.form__note--email a:hover {
+  color: var(--ivory);
 }
 
 .spinner {
@@ -411,6 +453,28 @@
 }
 
 .footer__nav a:hover {
+  color: var(--gold);
+}
+
+.footer__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  transition: color 0.25s ease;
+}
+
+.footer__email svg {
+  flex: none;
+  color: var(--gold);
+  opacity: 0.85;
+}
+
+.footer__email:hover {
   color: var(--gold);
 }
 
