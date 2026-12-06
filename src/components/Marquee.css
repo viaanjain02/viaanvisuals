@@ -1,0 +1,28 @@
+.marquee__track {
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 720px) {
+  .marquee {
+    padding: 16px 0;
+  }
+
+  .marquee__item {
+    gap: 22px;
+    padding: 0 22px;
+    font-size: 1.15rem;
+  }
+}

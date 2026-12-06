@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.cloud-attachments
+.freebuff
+openshorts
+opensource-clipping
+*.log
+.DS_Store
+Thumbs.db
