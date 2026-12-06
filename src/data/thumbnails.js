@@ -24,7 +24,7 @@ export const thumbnails = [
   {
     id: 'crazycraft-100',
     src: '/assets/thumb-2.jpg',
-    title: 'I Survived 100 Days in Crazy Craft (It Got Terrifying)',
+    title: 'I Survived 100 Days in Crazy Craft',
     category: 'Challenges & SMP',
     niche: '100 Days',
     hook: 'A three-headed golden dragon fills 70% of the frame, with the series branding locked to the bottom third so it never covers the monster.',
@@ -54,22 +54,22 @@ export const thumbnails = [
   {
     id: 'lightning-bedwars',
     src: '/assets/thumb-4.jpg',
-    title: 'Winning Bedwars With Only Lightning Horses',
+    title: 'How I Became a Spear-Mace Master In This SMP',
     category: 'PvP & Bedwars',
-    niche: 'Bedwars',
-    hook: 'A crowned player riding a rearing horse, charged with lightning, against a sunset castle. The rule of the challenge is obvious instantly.',
+    niche: 'Spear-Mace PvP',
+    hook: 'A crowned player rearing a lightning-charged horse toward a sunset castle, spear-mace raised. The mastery promise reads from the silhouette and the weapon alone.',
     lighting:
-      'Orange sunset backlight, teal-white lightning as the brightest object, and a dark purple bed field anchoring the bottom edge.',
+      'Orange sunset backlight, teal-white lightning as the brightest object, and a dark purple ground field anchoring the bottom edge.',
     expression:
-      'The player leans forward, jaw set, crown catching the light — it reads as reckless confidence rather than a generic victory pose.',
+      'The player leans forward, jaw set, crown catching the light — it reads as earned confidence rather than a generic victory pose.',
     typography:
-      'No overlay text. The series uses a consistent crown motif instead, which keeps the channel grid recognisable without repeating a logo.',
+      'No overlay text. The crown-and-steed motif repeats across the SMP series, which keeps the channel grid recognisable without repeating a logo.',
     palette: ['#F97316', '#38BDF8', '#A855F7', '#0EA5E9'],
   },
   {
     id: 'dnd-hardcore',
     src: '/assets/thumb-5.jpg',
-    title: 'Dungeons & Dragons Hardcore — Episode 1 (Permadeath)',
+    title: 'Dungeons & Dragons Hardcore — Episode 1',
     category: 'Modded & Tutorials',
     niche: 'Modded Series',
     hook: 'Dragon head on the left, wizard casting on the right, castle in the middle. Two threats and one destination, balanced for a 16:9 crop.',
@@ -84,7 +84,7 @@ export const thumbnails = [
   {
     id: 'sharpness-x',
     src: '/assets/thumb-3.jpg',
-    title: 'How I Got The MOST ILLEGAL Sword on this Server',
+    title: 'How I Got The MOST ILLEGAL Sword on this SMP',
     category: 'Modded & Tutorials',
     niche: 'Mod Showcase',
     hook: 'A giant enchanted sword cutting the frame diagonally, with a clean stat card listing the three enchants viewers came for.',
